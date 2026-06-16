@@ -1,0 +1,159 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    list-style-type: none;
+}
+.container{
+    width: 100%;
+    height: 100vh;
+}
+.top{
+    width: 100%;
+    height: calc(100% - 120px);
+    display: flex;
+}
+.bottom{
+    width: 100%;
+    height: 120px;
+    display: flex;
+    background-color: #ccc;
+}
+.left{
+    width: 200px;
+    height: 100%;
+    background-color: salmon;
+}
+.logo1{
+    width: 200px;
+    height: 100px;
+    text-align: center;
+    color: red;
+    font-size: 30px;
+    padding-top: 30px;
+    font-weight: bolder;
+}
+.menu{
+    text-align: center;
+    margin-top: 100px;
+}
+.menu>li:hover{
+    background-color: pink;
+}
+.sub-menu{
+    display: none;
+}
+.sub-menu>li:hover{
+    background-color: palevioletred;
+}
+.right{
+    width: 400px;
+    height: 100%;
+}
+.notice{
+    width: 400px;
+    height: 25%;
+    font-size: 12px;
+    text-align: center;
+}
+.notice li{
+    margin-top: 15px;
+}
+.notice li:hover{
+    background-color: pink;
+}
+.gallery{
+    width: 400px;
+    height: 25%;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+.gallery li{
+    align-items: center;
+}
+.gallery img{
+    width: 150px;
+    height: 150px;
+}
+.banner{
+    width: 400px;
+    height: 25%;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+.banner img{
+    width: 120px;
+    height: 120px;
+}
+.shortcut{
+    width: 400px;
+    height: 25%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 10px;
+}
+.slide{
+    width: calc(100% - 600px);
+    height: 100%;
+    display: flex;
+    overflow: hidden;
+}
+.slide li{
+    width: 100%;
+    height: 100%;
+    flex-shrink: 0;
+    animation: sd 6s infinite;
+}
+@keyframes sd{
+    0%{
+        transform: translateX(-0%);
+    }
+    33%{
+        transform: translateX(-100%);
+    }
+    66%{
+        transform: translateX(-200%);
+    }
+    100%{
+        transform: translateX(-0%);
+    }
+}
+.slide img{
+    width: 100%;
+    height: 100%;
+}
+.logo2{
+    width: 200px;
+    height: 120px;
+    text-align: center;
+    font-size: 30px;
+    color: gray;
+    padding-top: 30px;
+}
+.f-menu{
+    width: calc(100% - 120px);
+    height: 120px;
+}
+.f-menu-top{
+    width: 100%;
+    height: 60px;
+    text-align: center;
+}
+.f-menu-bottom{
+    width: 100%;
+    height: 60px;
+    text-align: center;
+}
+.pop{
+    width: 600px;
+    height: 400px;
+    text-align: center;
+    background-color: pink;
+    position: absolute;
+    top: 40%;
+    left: 40%;
+    display: none;
+}
