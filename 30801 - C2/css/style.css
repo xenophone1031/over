@@ -1,0 +1,124 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    list-style-type: none;
+    border: 1px solid black;
+}
+.container{
+    width: 1000px;
+    height: 650px;
+    display: flex;
+}
+.left{
+    width: 200px;
+    height: 650px;
+}
+.logo1{
+    width: 200px;
+    height: 40px;
+}
+.logo1 img{
+    width: 200px;
+    height: 40px;
+}
+.menu{
+    text-align: center;
+    margin-top: 100px;
+}
+.menu li:hover{
+    background-color: pink;
+    color: white;
+}
+.sub-menu{
+    display: none;
+}
+.right{
+    width: 800px;
+    height: 650px;
+}
+.slide{
+    width: 800px;
+    height: 350px;
+    overflow: hidden;
+}
+.slide img{
+    width: 800px;
+    height: 350px;
+}
+.contents{
+    width: 800px;
+    height: 200px;
+    display: flex;
+}
+.notice{
+    width: 400px;
+    height: 200px;
+}
+.notice li{
+    margin-top: 10px;
+}
+.gallery{
+    width: 200px;
+    height: 200px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    font-size: 9px;
+    text-align: center;
+}
+.gallery img{
+    width: 60px;
+    height: 60px;
+}
+.banner{
+    width: 200px;
+    height: 200px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+.banner img{
+    width: 60px;
+    height: 60px;
+}
+.footer{
+    width: 800px;
+    height: 100px;
+    display: flex;
+}
+.copy{
+    width: 600px;
+    height: 100px;
+}
+.f-menu{
+    width: 200px;
+    height: 100px;
+}
+.top{
+    width: 200px;
+    height: 50px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+.top img{
+    width: 50px;
+    height: 50px;
+}
+.bottom{
+    width: 200px;
+    height: 50px;
+}
+.pop{
+    width: 400px;
+    height: 300px;
+    text-align: center;
+    background-color: wheat;
+
+    position: absolute;
+    top: 30%;
+    left: 30%;
+
+    display: none;
+}

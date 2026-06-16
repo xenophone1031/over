@@ -1,0 +1,144 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    list-style-type: none;
+
+    border: 1px solid black;
+}
+.container{
+    width: 100%;
+    height: 750px;
+}
+.top{
+    width: 100%;
+    height: 650px;
+    display: flex;
+}
+.left{
+    width: 200px;
+    height: 650px;
+}
+.logo1{
+    font-size: 30px;
+    text-align: center;
+    color: blue;
+}
+.menu{
+    text-align: center;
+    margin-top: 10px;
+}
+.menu li:hover{
+    background-color: skyblue;
+}
+.sub-menu{
+    display: none;
+}
+.spot-menu{
+    text-align: center;
+    margin-top: 50px;
+}
+.right{
+    width: calc(100% - 200px);
+    height: 650px;
+}
+.bottom{
+    width: 100%;
+    height: 100px;
+    display: flex;
+    background-color: aqua;
+}
+.slide-banner{
+    width: 100%;
+    height: 400px;
+    display: flex;
+}
+.slide{
+    width: calc(100% - 230px);
+    height: 400px;
+    display: flex;
+    overflow: hidden;
+}
+.slide li{
+    flex-shrink: 0;
+    width: 100%;
+    height: 400px;
+    animation: sd 6s infinite;
+}
+@keyframes sd{
+    0%{
+        transform: translateX(-0px);
+    }
+    33%{
+        transform: translateX(-100%);
+    }
+    66%{
+        transform: translateX(-200%);
+    }
+    100%{
+        transform: translateX(-0px);
+    }
+}
+.slide img{
+    width: 100%;
+    height: 400px;
+}
+.banner{
+    width: 230px;
+    height: 400px;
+    font-size: 10px;
+    text-align: center;
+}
+.contents{
+    width: 100%;
+    height: 250px;
+    display: flex;
+}
+.notice{
+    width: 50%;
+    height: 250px;
+}
+.notice li{
+    margin-top: 10px;
+}
+.gallery{
+    width: 50%;
+    height: 250px;
+    display: flex;
+   justify-content: space-around;
+   align-items: center;
+}
+.gallery img{
+    width: 160px;
+    height: 160px;
+}
+.logo2{
+    width: 200px;
+    height: 100px;
+    text-align: center;
+    font-size: 30px;
+    padding-top: 30px;
+    color: gray;
+}
+.family{
+    width: 230px;
+    height: 100px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.copy{
+    width: calc(100% - 430px);
+    height: 100px;
+    text-align: center;
+    padding-top: 20px;
+}
+.pop{
+    width: 1200px;
+    text-align: center;
+    background-color: antiquewhite;
+    position: absolute;
+    top: 30%;
+    left: 30%;
+    display: none;
+}
